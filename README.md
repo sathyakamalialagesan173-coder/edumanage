@@ -202,22 +202,6 @@ src/
 - **Reusable components:** `Table` (dynamic columns, pagination, loading/empty/error states), `Modal`, `InputField` (text/select/textarea/date), `Button`, `Loader`, `EmptyState`, `ErrorState`, `StatusBadge`.
 - **Validation:** Zod schemas in `utils/validation.js` are shared between forms via `@hookform/resolvers`.
 
----
-
-## Screenshots
-
-> Add screenshots here after running the app. Suggested captures:
->
-> - Login page
-> - Dashboard analytics with charts
-> - Students table with filters
-> - Student details page
-> - Attendance management
-> - Fee management with department summary
-> - Departments cards
-> - Mobile responsive drawer
-
----
 
 ## Connecting a Real Backend
 
